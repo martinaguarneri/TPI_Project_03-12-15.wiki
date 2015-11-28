@@ -2,10 +2,9 @@
 # 
 _What is the purpose of this assignement?_<br>
 The purpose of it is to produce a `JAVA Application` to get the weather of a city (or of an address) chosen by the user. To do this I used Google's Geocoding Service API to obtain the city's geographic coordinates; then I sent them to OpenWeatherMap to get the city's current weather.
+<br><br>
 
-<br>
-
-Those are the mainly steps of my application:<br>
+Those are the **mainly steps** of my application:<br>
 1. Ask the user the address through a user friendly graphic interface<br>
 2. Convert the address into Google's Geocoding Service standards<br>
 3. Send the address to Google's Geocoding Service using APIs<br>
@@ -16,9 +15,6 @@ Those are the mainly steps of my application:<br>
 <br>
 ***
 <br>
-
 Here's the list of the tools I used to make this project:
 * Netbeans IDE
-* other
-* other :8ball: 
-* other :+1: 
+* other is yet to come
