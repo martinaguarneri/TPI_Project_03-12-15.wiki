@@ -13,10 +13,12 @@ Those are the mainly steps of my application:<br>
 5. Send the geographic coodinates got from Google's Service to OpenWeatherMap to get the weather<br>
 6. Show the current weather to the user.<br>
 
+<br>
 ***
+<br>
 
 Here's the list of the tools I used to make this project:
-*Netbeans IDE
-*XML magic generator that I haven't chosen yet :100: 
-*Other useless thing :8ball: 
-*Google's Bees :+1: 
+* Netbeans IDE
+* other
+* other :8ball: 
+* other :+1: 
